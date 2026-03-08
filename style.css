@@ -1,0 +1,278 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto",sans-serif;
+    scrollbar-width: none;
+}
+body{
+    background-color: black;
+    
+}
+header{
+display: flex; 
+ 
+ height: 10vh;
+ width: 100%;
+ align-items: center;
+ justify-content: space-between;
+ padding: 20px 40px;
+ position: absolute;
+ z-index: 1;
+}
+
+.left-header{
+  display: flex;
+  margin-left: 120px;
+  margin-top: 40px;
+}
+.left-header>img{
+    width: 250px;
+    
+}
+.right-header{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-right: 120px;
+}
+.btn{
+    padding: 8px 10px;
+    border-radius: 5px;
+}
+.main-hero{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+.main-hero>img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.2);
+}
+.upper-hero{
+    position: absolute;
+    background-color: rgb(240, 248, 255, 0);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    padding: 380px;
+    z-index: 1;
+  
+}
+.upper-hero>div>input{
+  padding: 20px 100px;
+  border-radius: 5px;
+  background-color: transparent;
+}
+.upper-hero>h1{
+    color: rgb(255, 255, 255);
+    font-size: 80px;
+}
+.upper-hero>p{
+  color: white;
+  line-height: 30px;
+  font-size: 25px;
+  padding-left: 140px;
+}
+.upper-hero>h6{
+  color: white;
+  line-height: 30px;
+  font-size: 20px;
+  font-weight: 200;
+  
+}
+.btn{
+    padding: 15px 40px;
+    border-radius: 5px;
+    font-size: large;
+    border-style: none;
+    font-weight: 500;
+    background-color: red;
+    color: white;
+}
+.scroll-section {
+  height: 600px;
+  width: 85%;
+  padding-left: 200px;
+  position: relative;
+}
+.scroll-section h1 {
+  color: white;
+  margin-top: 30px;
+}
+.scroll-mian {
+  height: 500px;
+  width: 100%;
+  overflow-x: scroll;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  
+  
+}
+
+.scroll-mian::-webkit-scrollbar {
+  display:none;
+}
+
+.box {
+  width: 230px;
+  height: 300px;
+  flex-shrink: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  transition: 0.4s;
+  cursor: pointer;
+}
+
+.box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.box:hover {
+  transform: scale(1.08);
+}
+/* MOVIE SECTION */
+
+.movie-section {
+  padding-left: 200px;
+  background-color: rgb(0, 0, 0);
+  width: 90%;
+  height: auto;
+}
+
+.movie-section h2 {
+  color: white;
+  font-weight: 300;
+
+}
+.movie-row {
+  display: flex;
+  margin-top: 30px;
+  gap: 15px;
+}
+.movie-card {
+  width: 250px;
+  height: 400px;
+  color: white;
+  background-color: rgb(18, 61, 136);
+  border-radius: 15px;
+}
+.movie-card h3{
+  padding: 25px;
+  font-size: 30px;
+  font-weight: 300;
+}
+.movie-card p{
+  padding: 20px;
+  font-size: 20px;
+}
+.movie-card img {
+  width: 25%;
+  height: 15%;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-left: 170px;
+  margin-top: 30px;
+}
+
+.question{
+  height: auto;
+  background-color: black;
+}
+.question h4{
+  color: white;
+  padding-left: 200px;
+  font-size: 30px;
+  font-weight: 200;
+  margin-top: 50px;
+}
+.main-box{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  color: white;
+  margin-top: 15px;
+}
+.ques-box{
+  width: 72%;
+  height: 80px;
+  background-color: rgb(51, 51, 51);
+  margin-left: 200px;
+  display: flex;
+  padding: 20px;
+  font-size: 30px;
+  font-weight: 400;
+}
+.line-box{
+  margin-left: 200px;
+}
+.line-box p{
+  color: white;
+  margin-top: 90px;
+  margin-left: 200px;
+}
+.line-box>input{
+  padding: 20px 250px;
+  margin-top: 15px;
+  margin-left: 20px;
+  border-radius: 5px;
+  background-color: transparent;
+}
+.footer {
+  background-color: black;
+  color: #cdcdcd;
+  padding: 60px 80px;
+  margin-top: 60px;
+}
+
+.footer-container {
+  width: 80%;
+  margin: auto;
+}
+
+.footer-top {
+  margin-bottom: 30px;
+}
+.footer-top a {
+  color: #cdcdcd;
+  text-decoration: underline;
+}
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  margin-bottom: 30px;
+}
+.footer-links ul {
+  list-style: none;
+}
+.footer-links li {
+  margin-bottom: 12px;
+}
+.footer-links a {
+  color: #bbbbbb;
+  text-decoration: underline;
+  font-size: 14px;
+}
+.footer-links a:hover {
+  text-decoration: underline;
+}
+.footer-language select {
+  background-color: black;
+  color: #757575;
+  border: 1px solid #757575;
+  padding: 8px 15px;
+  margin-bottom: 20px;
+}
+.footer-country {
+  font-size: 14px;
+}
